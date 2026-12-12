@@ -1,7 +1,7 @@
 <a href="https://gazafernanda.github.io/Portfolio/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gazafernanda/gazafernanda/main/assets/card-dark.svg">
-    <img alt="Gaza Fernanda, Front End Developer. Interface design and frontend architecture; React, Next.js, Vue, Laravel, Go, ASP.NET Core. A year of GitHub activity, refreshed daily." src="https://raw.githubusercontent.com/gazafernanda/gazafernanda/main/assets/card-light.svg">
+    <img alt="Gaza Fernanda. Interface design and frontend architecture; React, Next.js, Vue, Laravel, Go, ASP.NET Core. A year of GitHub activity, refreshed daily." src="https://raw.githubusercontent.com/gazafernanda/gazafernanda/main/assets/card-light.svg">
   </picture>
 </a>
 
